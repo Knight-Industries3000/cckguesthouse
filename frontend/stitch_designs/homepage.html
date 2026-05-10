@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CCK Overnight Stay | Luxury Boutique Guesthouse</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-background": "#1b1c1c",
+                      "inverse-primary": "#e8beab",
+                      "on-secondary-fixed": "#241a00",
+                      "on-surface": "#1b1c1c",
+                      "outline-variant": "#d4c3bc",
+                      "secondary-container": "#fed65b",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#e4e4cc",
+                      "surface-bright": "#fbf9f8",
+                      "secondary": "#735c00",
+                      "inverse-on-surface": "#f3f0f0",
+                      "primary": "#634537",
+                      "secondary-fixed": "#ffe088",
+                      "on-primary-fixed": "#2c160a",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#775748",
+                      "secondary-fixed-dim": "#e9c349",
+                      "primary-container": "#7d5c4d",
+                      "on-primary-fixed-variant": "#5d4032",
+                      "on-error-container": "#93000a",
+                      "surface-container-low": "#f6f3f2",
+                      "surface-container-high": "#eae8e7",
+                      "on-secondary-fixed-variant": "#574500",
+                      "inverse-surface": "#303030",
+                      "tertiary-fixed-dim": "#c8c8b0",
+                      "on-tertiary-fixed": "#1b1d0e",
+                      "outline": "#82746f",
+                      "on-surface-variant": "#50443f",
+                      "primary-fixed-dim": "#e8beab",
+                      "on-tertiary-container": "#e2e2ca",
+                      "on-secondary-container": "#745c00",
+                      "surface-container-highest": "#e4e2e1",
+                      "surface-variant": "#e4e2e1",
+                      "surface-dim": "#dcd9d9",
+                      "surface-container": "#f0eded",
+                      "surface": "#fbf9f8",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#ffdbcc",
+                      "tertiary": "#4b4d3b",
+                      "on-tertiary-fixed-variant": "#474836",
+                      "tertiary-container": "#636551",
+                      "error-container": "#ffdad6",
+                      "background": "#fbf9f8",
+                      "on-primary-container": "#ffd9c8",
+                      "surface-container-lowest": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "section-gap": "120px",
+                      "unit": "8px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Playfair Display"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "body-md": ["Inter"],
+                      "headline-sm": ["Playfair Display"],
+                      "headline-md": ["Playfair Display"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "caption": ["Inter"]
+              },
+              "fontSize": {
+                      "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .luxury-shadow {
+            box-shadow: 0 8px 32px 0 rgba(27, 28, 28, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] max-w-container-max rounded-xl glass-panel luxury-shadow flex justify-between items-center px-6 py-4 z-50">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">menu</span>
+<h1 class="font-display-lg text-headline-md tracking-tight text-primary">CCK Overnight Stay</h1>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-semibold border-b-2 border-secondary font-body-md" href="#">Home</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-all" href="#">The Guesthouse</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-all" href="#">Suites</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-all" href="#">Amenities</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:bg-primary-container transition-all active:scale-95">Book Now</button>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center pt-20">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A grand luxury boutique guesthouse exterior captured at dusk with warm amber light spilling from large windows. The building features elegant classical architecture with modern minimalist touches, surrounded by manicured gardens and tall cypress trees under a soft purple twilight sky. The lighting is high-end and cinematic, emphasizing a warm sophistication and welcoming atmosphere with a premium, curated feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvnzVbxu3ApFMo2Scb6z7J9hXloQw3h6MPUEgDvgQKeHOUJhuWK8siZ9HsZ1lfBx7t1sBcuZYySlwK9PegqsE7UT8uh6MWR99VKRtt3pg5eA_Ja1UBjd5oz1mEbtzv3uo6d4IDO9u2GN_RC9UHFa_oK2B6RhN07EdSkyf4qnC3D5Kvhj7E3M4sZ-OVBRG9N2bVTxUMORXec-vMpguGmvYZxqB7NYfv2PQwnRqa1mASUyg4upRxgt0dllhKQ0_Dv0Ksc4YjKpE658GI"/>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 text-center max-w-3xl px-margin-mobile md:px-margin-desktop">
+<div class="glass-panel p-10 rounded-2xl luxury-shadow border border-white/30">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Experience Comfort at CCK Overnight Stay</h2>
+<p class="font-body-lg text-on-surface-variant mb-10">Luxury, comfort, and affordable overnight accommodation in the heart of the city's most serene district.</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-md text-lg hover:shadow-lg transition-all active:scale-95">Book a Room</button>
+</div>
+</div>
+<!-- Booking Bar Overlay -->
+<div class="absolute bottom-0 translate-y-1/2 left-1/2 -translate-x-1/2 w-full max-w-container-max px-margin-mobile md:px-margin-desktop z-20">
+<div class="glass-panel p-6 rounded-2xl luxury-shadow border border-white/40 flex flex-col md:flex-row gap-4 items-end">
+<div class="w-full flex-1">
+<label class="block font-label-md text-primary mb-2">Check-in</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-1 focus:ring-secondary text-on-surface" type="date"/>
+</div>
+<div class="w-full flex-1">
+<label class="block font-label-md text-primary mb-2">Check-out</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-1 focus:ring-secondary text-on-surface" type="date"/>
+</div>
+<div class="w-full flex-1">
+<label class="block font-label-md text-primary mb-2">Guests</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg focus:ring-1 focus:ring-secondary text-on-surface">
+<option>1 Guest</option>
+<option>2 Guests</option>
+<option>3 Guests</option>
+<option>4 Guests</option>
+</select>
+</div>
+<div class="w-full flex-1">
+<label class="block font-label-md text-primary mb-2">Room Type</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg focus:ring-1 focus:ring-secondary text-on-surface">
+<option>Suite</option>
+<option>Standard</option>
+<option>Executive</option>
+</select>
+</div>
+<button class="w-full md:w-auto bg-secondary text-on-secondary px-8 py-3 rounded-lg font-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all">Search</button>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2">
+<span class="text-secondary font-label-md uppercase tracking-widest mb-4 block">Refined Living</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-primary mb-6">Your Sanctuary in the City</h2>
+<p class="font-body-lg text-on-surface-variant leading-relaxed mb-8">
+                CCK Overnight Stay is more than just a guesthouse; it’s a meticulously curated escape designed for the modern traveler. We bridge the gap between high-end boutique luxury and the personal warmth of a private residence. Here, every detail from the Egyptian cotton linens to the artisanal morning breakfast is chosen to provide a sense of calm, disciplined excellence.
+            </p>
+<div class="flex gap-8">
+<div class="text-center">
+<div class="text-primary font-display-lg text-headline-md">15</div>
+<div class="font-label-md text-on-surface-variant">Luxury Suites</div>
+</div>
+<div class="text-center">
+<div class="text-primary font-display-lg text-headline-md">4.9</div>
+<div class="font-label-md text-on-surface-variant">Guest Rating</div>
+</div>
+<div class="text-center">
+<div class="text-primary font-display-lg text-headline-md">24/7</div>
+<div class="font-label-md text-on-surface-variant">Concierge</div>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
+<img class="w-full h-80 object-cover rounded-2xl luxury-shadow" data-alt="An interior view of a luxury guesthouse lobby featuring soft beige walls, minimalist mid-century modern furniture, and a large arched window overlooking a lush green courtyard. The lighting is soft and natural, emphasizing a clean, airy, and sophisticated aesthetic consistent with a high-end boutique hotel. Warm clay brown accents are visible in the upholstery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChkE6zpB0Bo9_Z6HYJG_adKeavK9TecPgNlQMVnnMNT2TE0EhDFmC3B_02m7WtQJdnIi47EFUS2dEjQVDqDwgWNKTRGMKMb8VF0gpNiaQPVYuFzi0MAF2k3vc9AMNOT1iaurC5L1228LiNLX-S4sMZF2txZEyfWqFMTZO6BV3m0vlgG2q4jwCIRA2lNlumi_4x09ZsD9OdD7NMtZt7-aa_-odphC5fO18F8bI76VvwXXsXSBIeigER7sHxQ_Zea6oR7WUUAQSTUAwd"/>
+<img class="w-full h-80 object-cover rounded-2xl luxury-shadow mt-12" data-alt="A close-up shot of a beautifully prepared breakfast tray on a crisp white linen bed. The tray holds fresh croissants, artisanal coffee in a ceramic mug, and a small vase with a single gold-colored flower. The morning sunlight streams through sheer curtains, creating a serene and indulgent mood that evokes luxury and comfort in a boutique guesthouse setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3-GuEoyhPBvCP--Ebmg8H3mw-RtgABjQgIicnVS_OROZUQ7g7t47KjbmNmd_9VmRarlXvfh8DQM2A26DRljn0kMeqvBYxIL83onVR2kFzsmjfjVdZNkydqoRVE5GXCgphgSeFpk2hNbq_nSrA_tb0GrGchjXQXmZUzHsTVTU2NAWSOiYYbL25LHVvwg2hArxhZa8mia9TH92179jQFj0xr9isaFlesqp3L3kD4CQG_g3BOGyr3cvegCleZmFWo-r0giWTIqQ0aUTG"/>
+</div>
+</section>
+<!-- Featured Rooms -->
+<section class="mt-section-gap bg-surface-container-low py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="text-secondary font-label-md uppercase tracking-widest mb-2 block">Accommodations</span>
+<h2 class="font-display-lg text-headline-md md:text-headline-md text-primary">Featured Suites</h2>
+</div>
+<button class="text-primary border-b border-primary pb-1 font-label-md hover:text-secondary hover:border-secondary transition-all">View All Rooms</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Room Card 1 -->
+<div class="bg-white rounded-2xl overflow-hidden luxury-shadow group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A wide shot of a luxury heritage suite featuring a king-sized bed with plush pillows and a velvet throw. The room has high ceilings, dark hardwood floors, and a soft beige and gold color palette. A stylish reading nook with a designer chair sits by a window. The atmosphere is warm, curated, and expensive, suggesting a quiet sanctuary for guests." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChLav50d3TtrX1PW9-VZBrp3JPJNvDU_Vicg5k7lVq4YXESRfrLDZWUWgITXAA42d6e6wII9ULaSXafkMHnw5luvjIKw4QDYZFQ5ev2Yo-bVSsyEw8cz7OdMZOLLBKj8EgvOiwSGP_HpigwDdwXFov0BDZUWNObVPd4WKMDCjTySVg1L2JYbZcytpHKJCy8oDgxTn7eOH1iE99e8bUm4DFr70d5cuxyd6YV23nv4IQ8F9TUkHnwTWtaB12mlMGQpedX5i788WBzO35"/>
+<div class="absolute top-4 right-4 bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full font-label-md">Featured</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-primary">The Heritage Suite</h3>
+<div class="text-right">
+<span class="font-display-lg text-headline-sm text-primary">$120</span>
+<span class="text-on-surface-variant font-caption block">/night</span>
+</div>
+</div>
+<div class="flex gap-4 mb-6">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-caption">2 Guests</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">king_bed</span>
+<span class="text-caption">King Bed</span>
+</div>
+</div>
+<div class="flex gap-4 mb-8">
+<span class="material-symbols-outlined text-outline">wifi</span>
+<span class="material-symbols-outlined text-outline">ac_unit</span>
+<span class="material-symbols-outlined text-outline">tv</span>
+</div>
+<button class="w-full border border-secondary text-secondary py-3 rounded-lg font-label-md hover:bg-secondary hover:text-on-secondary transition-all">View Room</button>
+</div>
+</div>
+<!-- Room Card 2 -->
+<div class="bg-white rounded-2xl overflow-hidden luxury-shadow group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A modern executive room with clean lines and minimalist furniture. The room features a desk area, a large floor-to-ceiling window with a city view, and a queen-sized bed with neutral-toned linens. The lighting is bright and professional, utilizing the design system's soft beige and charcoal palette to create a focused yet comfortable environment for business travelers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvJFmEOCIST78xHagym6BzAJGV1e3fSnnvgp9uTGCN1XrjygPYF0YAd0LZor5uevJPxnOlwmKEuiuoPmZWb8V9XbXBckppuJ0NZg6yrzzYhpp93LqM3QiOG2XLZCIuw8y5vA5ZeIMaacLslnKl1d5h7oCHVnoPXp_9Cm5whwVgdsSLjWZhico2080vihmBNtLc-9KyPZBLC4_X6dawYE4gliU7h-Q1vBUuYUijEkcLF3W_0NIiQPxRnxNiXb5PBvnYrwu7R8Qqm1PG"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-primary">Executive Studio</h3>
+<div class="text-right">
+<span class="font-display-lg text-headline-sm text-primary">$145</span>
+<span class="text-on-surface-variant font-caption block">/night</span>
+</div>
+</div>
+<div class="flex gap-4 mb-6">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-caption">2 Guests</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">bed</span>
+<span class="text-caption">Queen Bed</span>
+</div>
+</div>
+<div class="flex gap-4 mb-8">
+<span class="material-symbols-outlined text-outline">wifi</span>
+<span class="material-symbols-outlined text-outline">work</span>
+<span class="material-symbols-outlined text-outline">ac_unit</span>
+</div>
+<button class="w-full border border-secondary text-secondary py-3 rounded-lg font-label-md hover:bg-secondary hover:text-on-secondary transition-all">View Room</button>
+</div>
+</div>
+<!-- Room Card 3 -->
+<div class="bg-white rounded-2xl overflow-hidden luxury-shadow group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An expansive presidential suite with a separate living area, featuring a plush charcoal-colored sofa and soft gold decorative pillows. Elegant architectural details like crown molding and a crystal chandelier are visible. Large windows fill the space with diffused daylight, highlighting the premium materials and spacious layout designed for the ultimate luxury stay." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_vGl8qvGHqrP07zmU0wiv0Q28HpKPCoFsv6q-DOSw8KuJKSwGDRli598DAl4BGlJDETQnBPDcRw4sdKuyUGXjReoxS4YjpYU_E16o-33I2yOHn7j99v_dAz5v9Cm-xMpnsVoGaNhEpILMWyzib7Mh_K8LsxT69FwiCKSXaGnTErSbDNoksrQB3_bRS2iJM6vn7krvUdRlUZXjsX2WGTrC01R37SVfx_1lyAwWfe03kzZKuMvEUoEwGGorKMkZOlINuVYYzoNiRLj8"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-sm text-primary">Garden Vista Suite</h3>
+<div class="text-right">
+<span class="font-display-lg text-headline-sm text-primary">$180</span>
+<span class="text-on-surface-variant font-caption block">/night</span>
+</div>
+</div>
+<div class="flex gap-4 mb-6">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-caption">4 Guests</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">king_bed</span>
+<span class="text-caption">2 King Beds</span>
+</div>
+</div>
+<div class="flex gap-4 mb-8">
+<span class="material-symbols-outlined text-outline">wifi</span>
+<span class="material-symbols-outlined text-outline">pool</span>
+<span class="material-symbols-outlined text-outline">coffee_maker</span>
+</div>
+<button class="w-full border border-secondary text-secondary py-3 rounded-lg font-label-md hover:bg-secondary hover:text-on-secondary transition-all">View Room</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Amenities Grid -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+<span class="text-secondary font-label-md uppercase tracking-widest mb-4 block">Our Amenities</span>
+<h2 class="font-display-lg text-headline-md md:text-headline-md text-primary mb-16">Designed for Your Comfort</h2>
+<div class="grid grid-cols-2 md:grid-cols-5 gap-12">
+<div class="flex flex-col items-center gap-4">
+<div class="w-20 h-20 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">wifi</span>
+</div>
+<span class="font-label-md text-on-surface">High-Speed WiFi</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="w-20 h-20 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">ac_unit</span>
+</div>
+<span class="font-label-md text-on-surface">Air Conditioning</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="w-20 h-20 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+</div>
+<span class="font-label-md text-on-surface">Artisanal Breakfast</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="w-20 h-20 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">local_parking</span>
+</div>
+<span class="font-label-md text-on-surface">Secure Parking</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="w-20 h-20 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">pool</span>
+</div>
+<span class="font-label-md text-on-surface">Swimming Pool</span>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop bg-primary py-section-gap">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-headline-md text-on-primary">Guest Reflections</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="bg-white/10 backdrop-blur-md p-10 rounded-2xl border border-white/10">
+<div class="flex gap-1 text-secondary-fixed mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-on-primary italic mb-8 leading-relaxed">
+                        "The perfect blend of modern convenience and classic hospitality. The staff at CCK treat you like royalty from the moment you step through the door. It's my go-to whenever I'm in the city for work or leisure."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed-dim rounded-full"></div>
+<div>
+<span class="block font-label-md text-on-primary">Eleanor Sterling</span>
+<span class="block text-caption text-primary-fixed">Executive Director</span>
+</div>
+</div>
+</div>
+<div class="bg-white/10 backdrop-blur-md p-10 rounded-2xl border border-white/10">
+<div class="flex gap-1 text-secondary-fixed mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-on-primary italic mb-8 leading-relaxed">
+                        "I was blown away by the Heritage Suite. The attention to detail in the interior design is incredible. Quiet, peaceful, and the breakfast was simply divine. Best value for money luxury stay I've experienced."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed-dim rounded-full"></div>
+<div>
+<span class="block font-label-md text-on-primary">Marcus Thorne</span>
+<span class="block text-caption text-primary-fixed">Travel Writer</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<span class="text-secondary font-label-md uppercase tracking-widest mb-2 block">Visual Journey</span>
+<h2 class="font-display-lg text-headline-md text-primary">Glimpse into Excellence</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+<div class="col-span-2 row-span-2 relative overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover" data-alt="A wide architectural shot of a minimalist swimming pool area at a boutique guesthouse. The pool is surrounded by white limestone tiles and elegant charcoal-gray lounge chairs. The water is a pristine turquoise, reflecting the soft gold of the late afternoon sun. The scene is quiet, high-end, and perfectly aligned with a luxury guesthouse brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcGhfZinm47Aj9OtWcG4DyNwEsxziwwVlQpXFDro6SqX7g_Zw0kW8GjjmRdSqED2W9Xpg73kKQBsQMmgEsFqeDQkmD_qHVV8id22RRk6rhOP2pGY6F6mDTjzBx1FL7J-HUJyPScWSIzQHd5_SLj10fbPsEoM914dftWPkkZZzX-_eSs2FuxKWnEKKAvn_CIT72PMyIWrAO1Eup_Q1nQC4iJ87fHLA-XmgYLoQ3ecjyq0tDrjXlyY5GYwNpqS-l66-L0sXv8YV16hvo"/>
+</div>
+<div class="relative overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover" data-alt="A cozy, elegantly lit bathroom featuring a deep soaking tub and gold fixtures. Soft candlelight and premium white towels create a spa-like atmosphere. The tiles are a sophisticated soft beige, contributing to the warm sophistication of the brand's visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3PmWNkNN3u0NE32JczqaSZfhvMQ1CUV_nwvs5CFpH5PN1qHW26G5oukKmwlXcKPG3MZfMiged8RgGgTPwAtCDrnJpdu3jhnYZyMSsbJCxSX7GiZajQPcWMCe9nVfc0IMOmjiIB-rnWGGeb8-0BYvHxB8MaQEiVdM2fF9PG2w-Yan2lqGrIaOXvI__NWfBpStbT_brGQ3dONxouWEZFC95WrIxoaiRBk5jnsJYgxlknUIsc4na50WVHb4gxewo49rfysTMMaYtxsHH"/>
+</div>
+<div class="row-span-2 relative overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover" data-alt="A meticulously curated garden terrace with gravel paths, manicured hedges, and comfortable outdoor seating. Potted plants and subtle outdoor lighting create an inviting space for evening relaxation. The setting is a private sanctuary, emphasizing peace and luxury in a city environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdGPV2UOuIigr8afrChek9fpsmJwMAtcgwrCHKoOSFofRdSw3VH776qcj9nJhHo_VxAAHEPhpC1NXo8w3ta2zQoElpV2ZU9T1JgaOYovL2O99PmcTY2Eyaggdg2EjrW34SAxtbplrHld3KweOTUlF_so-PGT9g5HUfxtMsfXrutkK0tF_olC_2hkdfynn3dCWEUs1Mg3kuKEsrve05mwAzJDtJP2n2rx2k2j9u10FmXXotyN_ltGBuZp4QrBIQHt7P781d8AXSvkPW"/>
+</div>
+<div class="relative overflow-hidden rounded-2xl">
+<img class="w-full h-full object-cover" data-alt="A high-end dining area with artisanal wooden tables and plush beige chairs. A large window provides a view of a peaceful courtyard. The lighting is warm and welcoming, perfectly showcasing the boutique guesthouse's commitment to sophisticated, comfortable social spaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzOeGe4RDiUmZKvXi2-kpWhP_sRZ6V-poPyfX64lgGZdylIP063CK5Oj9JSFmcHUoT3S506tK7_bUWX3igtJinuut7aiYkSCeDoCLSX_Aq0ctBjhq7CbsMH0qyTickU67fbkz5b8EILVmmF50ptVIFHytIR6CDBiUxrVlzOqNPCb3N8fuygIVnP2Y4vELUd3M1xOFnQBEB-Ype0lyyvmuvtDrw2ZiNFvzIB0rZvMj0PzNHdmQ8VeuRVGb7Iy6cCAvcuoBm9gRlTvXT"/>
+</div>
+</div>
+</section>
+<!-- Contact & Map -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row gap-12 mb-20">
+<div class="w-full md:w-1/2">
+<h2 class="font-display-lg text-headline-md text-primary mb-8">Reach Out</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<div>
+<span class="block font-label-md text-on-surface">Address</span>
+<p class="text-on-surface-variant">12 Heritage Lane, Sandton, Johannesburg, South Africa</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">phone</span>
+<div>
+<span class="block font-label-md text-on-surface">Phone</span>
+<p class="text-on-surface-variant">+27 11 456 7890</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<div>
+<span class="block font-label-md text-on-surface">Email</span>
+<p class="text-on-surface-variant">reservations@cckovernight.com</p>
+</div>
+</div>
+</div>
+<form class="mt-12 space-y-4">
+<input class="w-full bg-surface-container border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary" placeholder="Your Name" type="text"/>
+<input class="w-full bg-surface-container border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary" placeholder="Your Email" type="email"/>
+<textarea class="w-full bg-surface-container border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary" placeholder="Your Message" rows="4"></textarea>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-md w-full md:w-auto hover:bg-primary-container transition-all">Send Message</button>
+</form>
+</div>
+<div class="w-full md:w-1/2 h-[500px] rounded-2xl overflow-hidden luxury-shadow">
+<div class="w-full h-full bg-surface-container-high flex items-center justify-center relative">
+<img class="w-full h-full object-cover grayscale opacity-50" data-alt="A stylized aerial map view of an upscale neighborhood with clean grid layouts and lush green spaces. The map aesthetic is minimal, using shades of gray and soft gold to highlight key landmarks, perfectly fitting the sophisticated brand identity of CCK Overnight Stay." data-location="Johannesburg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8apc8wzZA0aOqZummz6xvIWYPJAJwLgr9b4RQNeidR4CB6xHH7FaDeeDP2FghGqWZ8TBoPAUpYr5LVRLsWmkWOk7eNbjg6Ui20eRnxUKjW1KnXYBdt4d2DbXvGcINAy0ZlCWmchwpfhi11kFj2iVuQZSkJQ4LwTVQ43YM5MnldURynAr0BZK5eOdLo0bX_Y9ghPD1zh9QJxNMg2ekHHq0LFDv5d2fgWoN5DdqjugmEh_vPcK-0UWASdbbSN7MsdJ4saZle_t6BAo1"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary text-on-primary p-4 rounded-full luxury-shadow border-4 border-white animate-bounce">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl mt-section-gap bg-surface-container-low border-t border-outline-variant flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 gap-8">
+<div>
+<h2 class="font-display-lg text-headline-sm text-primary mb-2">CCK Overnight Stay</h2>
+<p class="text-on-surface-variant font-body-md max-w-xs">Elevated accommodation for the discerning traveler. Professionalism in every detail.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="#">The Guesthouse</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="#">Suites</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="#">Amenities</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors" href="#">Contact Us</a>
+</div>
+<div class="text-right">
+<div class="flex gap-4 mb-4 justify-center md:justify-end">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">social_leaderboard</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">photo_camera</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer">alternate_email</span>
+</div>
+<p class="text-on-surface-variant font-body-md">© 2024 CCK Overnight Stay. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

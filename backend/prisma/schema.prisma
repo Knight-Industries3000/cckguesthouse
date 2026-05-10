@@ -1,0 +1,145 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Models (SQLite Compatible) ─────────────────────────────────────────────
+
+model User {
+  id           String   @id @default(uuid())
+  firstName    String
+  lastName     String
+  email        String   @unique
+  passwordHash String
+  phone        String?
+  role         String   @default("GUEST") // Enums not supported in SQLite, use String
+  isVerified   Boolean  @default(false)
+  isActive     Boolean  @default(true)
+  refreshToken String?
+  lastLoginAt  DateTime?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  bookings  Booking[]
+  reviews   Review[]
+
+  @@map("users")
+}
+
+model Room {
+  id            String   @id @default(uuid())
+  roomName      String
+  slug          String   @unique
+  description   String
+  roomType      String   // Enums not supported in SQLite
+  maxGuests     Int
+  pricePerNight Float
+  amenities     String   @default("[]") // JSON not supported in SQLite, use String
+  featuredImage String?
+  gallery       String   @default("[]") // JSON not supported in SQLite, use String
+  isActive      Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  bookings     Booking[]
+  availability Availability[]
+  reviews      Review[]
+  seasonalRates SeasonalRate[]
+
+  @@map("rooms")
+}
+
+model Booking {
+  id                 String   @id @default(uuid())
+  bookingReference   String   @unique
+  guestId            String
+  roomId             String
+  checkIn            DateTime
+  checkOut           DateTime
+  guestsCount        Int
+  basePrice          Float
+  taxes              Float
+  totalPrice         Float
+  currency           String   @default("NAD")
+  status             String   @default("PENDING") // Enums not supported
+  paymentStatus      String   @default("PENDING") // Enums not supported
+  specialRequests    String?
+  cancellationReason String?
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  guest   User     @relation(fields: [guestId], references: [id])
+  room    Room     @relation(fields: [roomId], references: [id])
+  payment Payment?
+
+  @@map("bookings")
+}
+
+model Payment {
+  id              String   @id @default(uuid())
+  bookingId       String   @unique
+  stripePaymentId String?  @unique
+  stripeIntentId  String?
+  amount          Float
+  currency        String   @default("NAD")
+  paymentMethod   String?
+  paymentStatus   String   @default("PENDING") // Enums not supported
+  refundAmount    Float?
+  refundReason    String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  booking Booking @relation(fields: [bookingId], references: [id])
+
+  @@map("payments")
+}
+
+model Availability {
+  id          String   @id @default(uuid())
+  roomId      String
+  date        DateTime
+  isAvailable Boolean  @default(true)
+  reason      String?
+  createdAt   DateTime @default(now())
+
+  room Room @relation(fields: [roomId], references: [id])
+
+  @@unique([roomId, date])
+  @@map("availability")
+}
+
+model SeasonalRate {
+  id         String   @id @default(uuid())
+  roomId     String
+  startDate  DateTime
+  endDate    DateTime
+  multiplier Float
+  label      String?
+  createdAt  DateTime @default(now())
+
+  room Room @relation(fields: [roomId], references: [id])
+
+  @@map("seasonal_rates")
+}
+
+model Review {
+  id         String   @id @default(uuid())
+  guestId    String
+  roomId     String
+  rating     Int
+  reviewText String?
+  isApproved Boolean  @default(false)
+  createdAt  DateTime @default(now())
+
+  guest User @relation(fields: [guestId], references: [id])
+  room  Room @relation(fields: [roomId], references: [id])
+
+  @@map("reviews")
+}

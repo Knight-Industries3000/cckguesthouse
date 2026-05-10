@@ -1,0 +1,30 @@
+export enum Role {
+  GUEST = 'GUEST',
+  ADMIN = 'ADMIN',
+  SUPER_ADMIN = 'SUPER_ADMIN',
+}
+
+export enum BookingStatus {
+  PENDING = 'PENDING',
+  CONFIRMED = 'CONFIRMED',
+  CHECKED_IN = 'CHECKED_IN',
+  CHECKED_OUT = 'CHECKED_OUT',
+  CANCELLED = 'CANCELLED',
+  REFUNDED = 'REFUNDED',
+}
+
+export enum PaymentStatus {
+  PENDING = 'PENDING',
+  PAID = 'PAID',
+  FAILED = 'FAILED',
+  REFUNDED = 'REFUNDED',
+  PARTIALLY_REFUNDED = 'PARTIALLY_REFUNDED',
+}
+
+export enum RoomType {
+  STANDARD = 'STANDARD',
+  DELUXE = 'DELUXE',
+  SUITE = 'SUITE',
+  PENTHOUSE = 'PENTHOUSE',
+  FAMILY = 'FAMILY',
+}

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detailed Room &amp; Booking Flow Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#554300",
+                        "secondary-fixed-dim": "#c9c6c1",
+                        "surface-bright": "#fbf9f8",
+                        "tertiary": "#5e5f54",
+                        "outline": "#7f7663",
+                        "secondary": "#5f5e5a",
+                        "secondary-container": "#e5e2dc",
+                        "on-secondary-fixed-variant": "#474743",
+                        "inverse-on-surface": "#f3f0f0",
+                        "inverse-primary": "#e9c349",
+                        "on-error-container": "#93000a",
+                        "background": "#fbf9f8",
+                        "tertiary-fixed-dim": "#c7c7ba",
+                        "surface-container-high": "#eae8e7",
+                        "on-surface-variant": "#4d4635",
+                        "on-primary-fixed": "#241a00",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-tint": "#735c00",
+                        "on-surface": "#1b1c1c",
+                        "surface-container": "#f0eded",
+                        "secondary-fixed": "#e5e2dc",
+                        "on-tertiary-fixed": "#1b1c14",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#ffe088",
+                        "on-secondary-container": "#656460",
+                        "surface-dim": "#dcd9d9",
+                        "primary-container": "#d4af37",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fbf9f8",
+                        "surface-variant": "#e4e2e1",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#44463c",
+                        "surface-container-highest": "#e4e2e1",
+                        "primary": "#735c00",
+                        "on-primary-fixed-variant": "#574500",
+                        "tertiary-fixed": "#e3e3d5",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#46483d",
+                        "outline-variant": "#d0c5af",
+                        "tertiary-container": "#b3b4a6",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-background": "#1b1c1c",
+                        "on-secondary-fixed": "#1c1c18",
+                        "inverse-surface": "#303030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/90 backdrop-blur-xl border-b border-outline-variant/10 shadow-sm transition-all ease-in-out duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<a class="font-headline-md text-headline-md tracking-tight text-primary dark:text-primary-fixed-dim" href="#">
+                CCK Overnight Stay
+            </a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary-container dark:hover:text-primary-fixed transition-colors duration-300" href="#">The Guesthouse</a>
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 hover:text-primary-container dark:hover:text-primary-fixed transition-colors duration-300" href="#">Suites</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary-container dark:hover:text-primary-fixed transition-colors duration-300" href="#">Experience</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary-container dark:hover:text-primary-fixed transition-colors duration-300" href="#">Journal</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 hover:text-primary-container dark:hover:text-primary-fixed transition-colors duration-300" href="#">Contact</a>
+</nav>
+<button class="hidden md:block bg-primary-container text-on-primary-fixed hover:bg-primary hover:text-on-primary px-6 py-2.5 rounded-DEFAULT transition-all duration-300 font-label-sm text-label-sm shadow-[0_4px_14px_0_rgba(212,175,55,0.39)] hover:shadow-[0_6px_20px_rgba(212,175,55,0.23)] hover:-translate-y-0.5">
+                Book Now
+            </button>
+<button class="md:hidden text-on-surface flex items-center justify-center p-2">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-28 pb-32 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Breadcrumbs & Header -->
+<div class="mb-8">
+<div class="flex items-center gap-2 text-on-surface-variant mb-4 font-label-sm text-label-sm">
+<a class="hover:text-primary transition-colors" href="#">Suites</a>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="text-primary">Royal Suite</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-2">The Royal Suite</h1>
+<p class="text-on-surface-variant font-body-lg text-body-lg max-w-2xl">A sanctuary of unparalleled luxury, offering expansive views and refined, handcrafted elegance for the discerning traveler.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">share</span>
+<span class="font-label-sm text-label-sm">Share</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-sm text-label-sm">Save</span>
+</button>
+</div>
+</div>
+</div>
+<!-- High-end Gallery -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-16 h-auto md:h-[600px]">
+<div class="md:col-span-3 rounded-xl overflow-hidden relative group h-[400px] md:h-full shadow-[0_10px_30px_rgba(0,0,0,0.04)] border border-primary-container/10">
+<img alt="Main Royal Suite view" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A luxurious, sunlit bedroom in a premium boutique guesthouse. The room features a plush king-sized bed with crisp white linens and a minimalist wooden headboard. Large floor-to-ceiling windows flood the space with soft, natural morning light, creating a bright, warm atmosphere. The color palette emphasizes off-whites, warm woods, and subtle champagne gold accents, embodying a modern, glassmorphic luxury aesthetic. The mood is serene and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0hfUIxUXGMcCYb4XMmx0nxdfY3MC8Ys7Y9jEUOqUjNVoblXX7BnLdpj7elIrz8YrXVnlGc5m-fbVhreu03XHIWsj7YEzooCnW6bWFyrI3X51dlPh9jqUxHYQ8Iadzznrl_S2JgSu3neOIpcVc0B6w9oeCBq4ZUqhl5-isAEIAFKS-Pob7LAYyesn1X_agiuWBIJ7dztDYo7SbS9w5ahfDvfVWSlrpm3blxm1jtB5HDgRfuCrDSxH0m_tU92sLDA3HFR3THw09xVY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-1 gap-4 h-full">
+<div class="rounded-xl overflow-hidden relative group shadow-[0_10px_30px_rgba(0,0,0,0.04)] border border-primary-container/10 md:h-[calc(50%-8px)]">
+<img alt="Royal Suite Bathroom" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An elegant, minimalist bathroom in a luxury suite. A large, freestanding white soaking tub sits prominently against a textured stone wall. Subtle ambient lighting highlights brass and champagne gold fixtures, reflecting off polished surfaces. The space feels meticulously clean, spacious, and calming, perfectly aligning with a high-end curated serenity design style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2WTEjOzyiu9JxxeN99dBPES9DNAKPmuG3aCEBypNUbsO_5mZOCJhPORnv_FyhRCKqwEykr2Dy7y5wEeFTFC1GRFpZnO2drEJkLu0xZ6KoQjHWX7EmLc6oOLM0FwgfwBqp0UfPqnit4uRPGdT7VqcDUUCGLw93zcCiQbp7MFfo1mk0UA_LqqtlMHYU-SQPoSmtUrlCdmds75S8xWghqJLnxmnhthMcxf4HVM2KLibYvQFeIgwXdnNpmF-LCPa08APii36jWpTTT8E"/>
+</div>
+<div class="rounded-xl overflow-hidden relative group shadow-[0_10px_30px_rgba(0,0,0,0.04)] border border-primary-container/10 md:h-[calc(50%-8px)]">
+<img alt="Royal Suite Lounge" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A refined, comfortable lounge area within a boutique luxury suite. A soft, off-white sofa is positioned near a large window, complemented by a minimalist wooden coffee table. Soft morning sunlight streams in, casting gentle shadows across the room. The decor is sparse but highly curated, emphasizing negative space and a warm, inviting luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmfwhxSLYYhiiJowsOOUhGazLIliQQC4XG0AD7QVg8tNqty345Ofe8G9AuVxYfDvw_gSC2TDkVjJHTODkDT3WDFdDIpeogJkVNMAvjK3HX4M6ZHSduRBx_dmozxC2feCyYfztrnQPHxgHWrSUGcwfi7JulDfSIrd6rG_cjfHxPZy-zlPTzSWWHOaKhbC1nKw38Be3GiEtAF9QNc1wJZXJH8cAOcuzJ1ikpXmT7gM0vOGt_6gAlyv4jugB4pErQSecTPDESx5IFSQU"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+<span class="text-white font-label-sm text-label-sm tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined">photo_library</span> VIEW ALL PHOTOS
+                         </span>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Content: Description & Amenities -->
+<div class="lg:col-span-7 xl:col-span-8 space-y-12">
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6 border-b border-outline-variant/30 pb-4">Curated Serenity</h2>
+<div class="prose prose-stone text-on-surface-variant font-body-lg text-body-lg space-y-6">
+<p>Experience the epitome of quiet luxury in our Royal Suite. Designed for those who appreciate the finer details, this expansive space seamlessly blends minimalist architecture with warm, inviting textures. Every element, from the bespoke furnishings to the carefully curated artwork, has been selected to foster a sense of unhurried relaxation.</p>
+<p>Wake up to panoramic views bathed in natural morning light. The open-plan design features a dedicated lounge area, a sleeping quarters anchored by a king-sized bed adorned in premium linens, and a spa-inspired bathroom that invites lingering.</p>
+</div>
+</section>
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6 border-b border-outline-variant/30 pb-4">Suite Amenities</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-y-6 gap-x-4">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">king_bed</span>
+<span>King Size Bed</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">wifi</span>
+<span>High-Speed Wi-Fi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">ac_unit</span>
+<span>Climate Control</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">coffee_maker</span>
+<span>Artisanal Coffee</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">bathtub</span>
+<span>Soaking Tub</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">balcony</span>
+<span>Private Balcony</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">room_service</span>
+<span>24/7 Room Service</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">local_bar</span>
+<span>Curated Minibar</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/80">dry_cleaning</span>
+<span>Laundry Service</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Content: Booking Sidebar -->
+<div class="lg:col-span-5 xl:col-span-4">
+<div class="sticky top-28 bg-surface-container-lowest rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.08)] border border-primary-container/20 p-6 md:p-8 backdrop-blur-xl transition-all duration-300 hover:shadow-[0_15px_40px_rgba(0,0,0,0.12)] hover:-translate-y-1">
+<div class="flex justify-between items-baseline mb-6 border-b border-outline-variant/20 pb-6">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-on-surface">NAD 4,500</span>
+<span class="text-on-surface-variant text-sm">/ night</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined icon-fill text-sm">star</span>
+<span class="font-label-sm text-label-sm">4.9 (120 Reviews)</span>
+</div>
+</div>
+<!-- Booking Form -->
+<form class="space-y-6">
+<!-- Dates -->
+<div class="grid grid-cols-2 gap-px bg-outline-variant/30 rounded-lg overflow-hidden border border-outline-variant/30">
+<div class="bg-surface-container-lowest p-3 cursor-pointer hover:bg-surface-container-low transition-colors group relative">
+<label class="block text-xs font-semibold tracking-wider text-on-surface-variant mb-1 group-hover:text-primary transition-colors uppercase">Check-In</label>
+<div class="text-on-surface font-body-md text-body-md">Oct 12, 2024</div>
+<!-- Floating focus line -->
+<div class="absolute bottom-0 left-0 w-full h-0.5 bg-primary transform scale-x-0 group-focus-within:scale-x-100 transition-transform origin-left"></div>
+</div>
+<div class="bg-surface-container-lowest p-3 cursor-pointer hover:bg-surface-container-low transition-colors group relative">
+<label class="block text-xs font-semibold tracking-wider text-on-surface-variant mb-1 group-hover:text-primary transition-colors uppercase">Check-Out</label>
+<div class="text-on-surface-variant font-body-md text-body-md">Add Date</div>
+<div class="absolute bottom-0 left-0 w-full h-0.5 bg-primary transform scale-x-0 group-focus-within:scale-x-100 transition-transform origin-left"></div>
+</div>
+</div>
+<!-- Guests -->
+<div class="bg-surface-container-lowest p-3 cursor-pointer hover:bg-surface-container-low transition-colors rounded-lg border border-outline-variant/30 flex justify-between items-center group relative">
+<div>
+<label class="block text-xs font-semibold tracking-wider text-on-surface-variant mb-1 group-hover:text-primary transition-colors uppercase">Guests</label>
+<div class="text-on-surface font-body-md text-body-md">2 Guests</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">expand_more</span>
+<div class="absolute bottom-0 left-0 w-full h-0.5 bg-primary transform scale-x-0 group-focus-within:scale-x-100 transition-transform origin-left"></div>
+</div>
+<!-- Payment Method Selector -->
+<div class="space-y-3 pt-4 border-t border-outline-variant/20">
+<label class="block text-xs font-semibold tracking-wider text-on-surface-variant uppercase">Payment Method</label>
+<div class="grid grid-cols-2 gap-3">
+<label class="flex items-center justify-center gap-2 p-3 border border-primary bg-primary/5 rounded-lg cursor-pointer transition-all">
+<input checked="" class="hidden" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-primary text-xl">credit_card</span>
+<span class="font-label-sm text-label-sm text-primary">Card</span>
+</label>
+<label class="flex items-center justify-center gap-2 p-3 border border-outline-variant/30 hover:border-primary/50 hover:bg-surface-container-low rounded-lg cursor-pointer transition-all">
+<input class="hidden" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-on-surface-variant text-xl">account_balance</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">EFT</span>
+</label>
+</div>
+</div>
+<!-- Price Summary -->
+<div class="bg-surface-container-low rounded-lg p-4 space-y-3">
+<div class="flex justify-between text-on-surface-variant font-body-md text-body-md">
+<span>NAD 4,500 x 3 nights</span>
+<span>NAD 13,500</span>
+</div>
+<div class="flex justify-between text-on-surface-variant font-body-md text-body-md">
+<span>Service Fee</span>
+<span>NAD 800</span>
+</div>
+<div class="flex justify-between text-on-surface-variant font-body-md text-body-md border-b border-outline-variant/20 pb-3">
+<span>VAT (15%)</span>
+<span>NAD 2,145</span>
+</div>
+<div class="flex justify-between items-center pt-1">
+<span class="font-headline-md text-headline-md text-on-surface">Total</span>
+<span class="font-headline-md text-headline-md text-on-surface">NAD 16,445</span>
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full bg-primary-container text-on-primary-fixed hover:bg-primary hover:text-on-primary py-4 rounded-lg transition-all duration-300 font-label-sm text-label-sm uppercase tracking-wider shadow-[0_4px_14px_0_rgba(212,175,55,0.39)] hover:shadow-[0_6px_20px_rgba(212,175,55,0.23)] hover:-translate-y-0.5" type="button">
+                            Confirm Booking
+                        </button>
+<p class="text-center text-on-surface-variant text-xs mt-4">You won't be charged yet.</p>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-10 bg-surface-container-low dark:bg-surface-dim border-t border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="md:col-span-1 flex flex-col items-start gap-4">
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim" href="#">
+                    CCK Overnight Stay
+                </a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    Curated Serenity Defined. Experience unhurried luxury in our thoughtfully designed spaces.
+                </p>
+</div>
+<div class="flex flex-col gap-3 font-body-md text-body-md">
+<h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider mb-2">Legal</h4>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-3 font-body-md text-body-md">
+<h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider mb-2">Company</h4>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Press Kit</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-3 font-body-md text-body-md md:items-end">
+<h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider mb-2">Connect</h4>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-12 pt-8 border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
+                © 2024 CCK Overnight Stay. Curated Serenity Defined.
+            </p>
+</div>
+</footer>
+</body></html>

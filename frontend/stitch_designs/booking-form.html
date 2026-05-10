@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#fbf9f8",
+                    "on-secondary-fixed-variant": "#574500",
+                    "surface-tint": "#775748",
+                    "surface-variant": "#e4e2e1",
+                    "surface-bright": "#fbf9f8",
+                    "surface-container": "#f0eded",
+                    "surface-container-high": "#eae8e7",
+                    "secondary": "#735c00",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-container": "#ffd9c8",
+                    "primary-fixed": "#ffdbcc",
+                    "outline": "#82746f",
+                    "error": "#ba1a1a",
+                    "background": "#fbf9f8",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#636551",
+                    "surface-dim": "#dcd9d9",
+                    "inverse-primary": "#e8beab",
+                    "tertiary-fixed-dim": "#c8c8b0",
+                    "on-tertiary-fixed-variant": "#474836",
+                    "on-secondary-container": "#745c00",
+                    "primary-container": "#7d5c4d",
+                    "secondary-container": "#fed65b",
+                    "on-tertiary-fixed": "#1b1d0e",
+                    "inverse-surface": "#303030",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#2c160a",
+                    "inverse-on-surface": "#f3f0f0",
+                    "secondary-fixed-dim": "#e9c349",
+                    "surface-container-highest": "#e4e2e1",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#50443f",
+                    "outline-variant": "#d4c3bc",
+                    "tertiary-fixed": "#e4e4cc",
+                    "on-surface": "#1b1c1c",
+                    "secondary-fixed": "#ffe088",
+                    "primary-fixed-dim": "#e8beab",
+                    "primary": "#634537",
+                    "on-primary-fixed-variant": "#5d4032",
+                    "surface-container-low": "#f6f3f2",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#e2e2ca",
+                    "on-secondary-fixed": "#241a00",
+                    "on-background": "#1b1c1c",
+                    "tertiary": "#4b4d3b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "caption": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed-dim">
+<!-- Top Navigation -->
+<header class="fixed top-0 left-0 w-full bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-xl border-b border-white/20 shadow-sm z-50">
+<nav class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+<span class="font-headline-md text-headline-md text-primary tracking-tight">CCK Overnight Stay</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">The Guesthouse</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Suites</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Amenities</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-md hover:opacity-80 active:scale-95 transition-all">Book Now</button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Imagery Column -->
+<div class="lg:col-span-5 space-y-gutter hidden lg:block">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A high-end boutique hotel suite showcasing warm sophistication and minimalist luxury. The room features soft beige textiles, a plush king-sized bed with crisp white linens, and warm clay brown accents in the decorative pillows and throws. Large floor-to-ceiling windows allow soft, natural light to illuminate the space, highlighting the clean lines and glass surfaces. The mood is serene, curated, and deeply inviting, perfectly capturing the premium modern rental aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE-sHgLDvvqexk_JBFLiStlhsFKIdrJokEZXTWLKujS9VLJhxz6ikRc8hL5qVWs-wIDM1KZry2bpdXJKBl0ZsYe38uH4aX0rFRkquo9LdegOW4mn-1qUR9wWHronYuXZ9mlFRRisy21AJWVLd5Xr4DURdBc6MO2VqEZPCZpa1eJ-b40mmnOz53_Qu1pD3AKqeR3EFl2_cS8N8ftENe5MaAP5r-LnkaKbjHFx1yBKtlSfjhi476hazJ5-RqGkyKzIu3NZHBHTw6JZnt"/>
+</div>
+<div class="p-8 bg-surface-container-low rounded-xl">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">A Curated Escape</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+                            "The design bridges the gap between structured excellence and personal charm. Every detail is an invitation to rest."
+                        </p>
+</div>
+</div>
+<!-- Form Column -->
+<div class="lg:col-span-7">
+<div class="glass-panel p-8 md:p-12 rounded-xl shadow-xl">
+<div class="mb-10 text-center lg:text-left">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Reserve Your Sanctuary</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                                Begin your journey to tranquility. Please provide your details below to request a bespoke overnight experience.
+                            </p>
+</div>
+<form class="space-y-8">
+<!-- Section: Personal Information -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="col-span-full">
+<label class="block font-label-md text-label-md text-primary mb-2">Full Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary transition-all font-body-md" placeholder="e.g. Julianne Sterling" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary transition-all font-body-md" placeholder="julianne@example.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Phone Number</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary transition-all font-body-md" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+</div>
+<!-- Section: Stay Details -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Check-in Date</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary transition-all font-body-md appearance-none" type="date"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Check-out Date</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary transition-all font-body-md appearance-none" type="date"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Number of Guests</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary transition-all font-body-md appearance-none">
+<option>1 Guest</option>
+<option selected="">2 Guests</option>
+<option>3 Guests</option>
+<option>4 Guests</option>
+<option>5+ Guests</option>
+</select>
+</div>
+</div>
+<!-- Section: Additional Info -->
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Special Requests</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-1 focus:ring-secondary transition-all font-body-md" placeholder="Dietary preferences, accessibility needs, or special occasions..." rows="4"></textarea>
+</div>
+<!-- Submission -->
+<div class="space-y-6">
+<button class="w-full bg-primary-container text-on-primary-container py-5 rounded-lg font-label-md text-lg hover:opacity-90 active:scale-[0.98] transition-all shadow-md" type="submit">
+                                    Submit Reservation Request
+                                </button>
+<div class="flex items-start gap-4 p-4 bg-surface-container-highest/30 rounded-lg border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="info">info</span>
+<p class="font-caption text-caption text-on-surface-variant">
+                                        This is a reservation request only. No online payment is required at this stage. Our team will contact you to finalize your stay.
+                                    </p>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap bg-surface-container-lowest dark:bg-surface-container-high">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop max-w-container-max mx-auto gap-gutter">
+<div class="space-y-4">
+<span class="font-headline-sm text-headline-sm text-primary">CCK Overnight Stay</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    Curated luxury rentals for those seeking a modern sanctuary.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="space-y-4">
+<span class="font-label-md text-label-md text-primary">Explore</span>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-gold transition-all" href="#">The Guesthouse</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-gold transition-all" href="#">Suites</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<span class="font-label-md text-label-md text-primary">Services</span>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-gold transition-all" href="#">Amenities</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-gold transition-all" href="#">Concierge</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<span class="font-label-md text-label-md text-primary">Support</span>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-gold transition-all" href="#">Contact Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-gold transition-all" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<span class="font-label-md text-label-md text-primary">Social</span>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="photo_camera">photo_camera</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary" data-icon="public">public</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-section-gap px-margin-desktop max-w-container-max mx-auto border-t border-outline-variant/30 pt-8">
+<p class="font-caption text-caption text-on-surface-variant">© 2024 CCK Overnight Stay. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
